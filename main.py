@@ -1,6 +1,8 @@
 """Write one CAPTCHA one-liner to /output/entry.txt.
 
 Standard library only, deterministic, no network or API keys.
+The joke: the CAPTCHA rejects the human for solving it too cleanly,
+because a real human would have failed twice and blamed the machine.
 """
 
 import os
